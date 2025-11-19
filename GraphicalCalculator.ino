@@ -1,4 +1,4 @@
-``  #include <LCDWIKI_GUI.h>   // Core GUI functions for TFT display
+#include <LCDWIKI_GUI.h>   // Core GUI functions for TFT display
 #include <LCDWIKI_KBV.h>   // Hardware-specific driver for ILI9341
 #include <TouchScreen.h>   // Library to handle touchscreen input
 #include <math.h>          // For math functions like sin, cos, sqrt
@@ -417,4 +417,5 @@ void loop() {
       }
     }
   }
+
 }
